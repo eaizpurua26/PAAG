@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE saskia SYSTEM "saski.dtd">
+
+<saskia>
+    <eroslea>
+        <izena>Jon Garcia</izena>
+        <NAN>12345678Z</NAN>
+        <telefonoa>612345678</telefonoa>
+    </eroslea>
+
+    <produktua id="p1">
+        <izena>Ogia</izena>
+        <deskribapena>Gari-ogia</deskribapena>
+        <kategoriak>
+            <kategoria>Elikagaiak</kategoria>
+            <kategoria>Okindegia</kategoria>
+        </kategoriak>
+        <kantitatea>2</kantitatea>
+        <prezioa>1.50</prezioa>
+        <osagaiak>
+            <osagaia>Irina</osagaia>
+            <osagaia>Ura</osagaia>
+            <osagaia>Gatza</osagaia>
+            <osagaia>Legamia</osagaia>
+        </osagaiak>
+        <ekoizlea>
+            <izena>Herriko Okindegia</izena>
+            <helbidea>Kale Nagusia 10</helbidea>
+        </ekoizlea>
+    </produktua>
+
+    <produktua id="p2">
+        <izena>Esnea</izena>
+        <deskribapena>Behi-esne osoa</deskribapena>
+        <kategoriak>
+            <kategoria>Elikagaiak</kategoria>
+            <kategoria>Esnekiak</kategoria>
+        </kategoriak>
+        <kantitatea>3</kantitatea>
+        <prezioa>1.20</prezioa>
+        <osagaiak>
+            <osagaia>Behi-esnea</osagaia>
+        </osagaiak>
+        <ekoizlea>
+            <izena>Euskal Esnea</izena>
+            <helbidea>Industria kalea 5</helbidea>
+        </ekoizlea>
+    </produktua>
+</saskia>

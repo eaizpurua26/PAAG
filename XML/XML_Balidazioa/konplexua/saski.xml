@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE saskia SYSTEM "saski.dtd">
+
+<saskia>
+    <produktua id="p1">
+        <izena>Ogia</izena>
+        <kantitatea>2</kantitatea>
+        <prezioa>1.50</prezioa>
+    </produktua>
+
+    <produktua id="p2">
+        <izena>Esnea</izena>
+        <kantitatea>3</kantitatea>
+        <prezioa>1.20</prezioa>
+    </produktua>
+
+    <produktua id="p3">
+        <izena>Sagarra</izena>
+        <kantitatea>5</kantitatea>
+        <prezioa>0.80</prezioa>
+    </produktua>
+</saskia>
