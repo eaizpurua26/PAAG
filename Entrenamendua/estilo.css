@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+}
+
+.gorria {
+    background-color: red;
+    height: 20vh;
+    float: left;
+    width: 100%;
+}
+
+.urdina {
+    background-color: blue;
+    height: 20vh;
+    float: left;
+    width: 50%;
+}
+
+.morea {
+    background-color: purple;
+    height: 20vh;
+    float: left;
+    width: 50%;
+}
+
+.berdea {
+    background-color: green;
+    height: 20vh;
+    float: left;
+    width: 33.33%;
+}
+
+.laranja {
+    background-color: orange;
+    height: 20vh;
+    float: left;
+    width: 33.33%;
+}
+
+.horia {
+    background-color: yellow;
+    height: 20vh;
+    float: left;
+    width: 33.33%;
+}

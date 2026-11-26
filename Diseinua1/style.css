@@ -1,0 +1,42 @@
+.kaxa1 {
+background: orange;
+float: left;
+width: 96%;
+height: 80px;
+margin: 0.5%;
+}
+.kaxa2 {
+background: red;
+float: left;
+width: 48%;
+height: 80px;
+margin: 0.5%;
+}
+.kaxa3 {
+background: blue;
+float: left;
+width: 48%;
+height: 80px;
+margin: 0.5%;
+}
+.kaxa4 {
+background: green;
+float: left;
+width: 30%;
+height: 80px;
+margin: 0.5%;
+}
+.kaxa5 {
+background: yellow;
+float: left;
+width: 30%;
+height: 80px;
+margin: 0.5%;
+}
+.kaxa6 {
+background: purple;
+float: left;
+width: 30%;
+height: 80px;
+margin: 0.5%;
+}

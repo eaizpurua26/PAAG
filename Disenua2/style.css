@@ -1,0 +1,86 @@
+body {
+    margin: 0.5%;
+    background-color: #f2f2f2;
+}
+
+.goiburua {
+    font-size: 20px;
+    background-color: #e5ffc7;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #78e879;
+    width: 100%;
+    height: 13vh;
+    line-height: 13vh;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 2vh;
+}
+
+.menua {
+    font-size: 20px;
+    background-color: #f6c1c1;
+    display: inline-block;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #78e879;
+    width: 22%;
+    height: 71vh;
+    text-align: center;
+    vertical-align: top;
+    box-sizing: border-box;
+    padding-top: 3vh;
+    margin-right: 1%;
+}
+
+.zerrenda {
+    background-color: #e5ffc7;
+    display: inline-block;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #78e879;
+    width: 77%;
+    height: 71vh;
+    text-align: center;
+    vertical-align: top;
+    box-sizing: border-box;
+    padding: 2%;
+}
+
+.lerroa {
+    background-color: #acd3e6;
+    border-radius: 10px;
+    width: 100%;
+    height: 16vh;
+    line-height: 10vh;
+    text-align: left;
+    box-sizing: border-box;
+    padding-left: 3%;
+    margin-bottom: 4vh;
+}
+
+.lehen-lerroa {
+    margin-top: 2vh;
+}
+
+.azken-lerroa {
+    margin-bottom: 0;
+}
+
+.oina {
+    font-size: 20px;
+    background-color: #e5ffc7;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #78e879;
+    width: 100%;
+    height: 10vh;
+    line-height: 10vh;
+    text-align: center;
+    box-sizing: border-box;
+    margin-top: 2vh;
+}

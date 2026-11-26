@@ -1,0 +1,25 @@
+{
+  "puntuazioak": [
+    {
+      "jokoa": "Urkatua",
+      "jokalaria": "Eneko",
+      "puntuazioa": 8,
+      "data": "2026-11-17",
+      "ordua": "10:30"
+    },
+    {
+      "jokoa": "Harri-Orri-Har",
+      "jokalaria": "Eneko",
+      "puntuazioa": 3,
+      "data": "2026-11-17",
+      "ordua": "10:35"
+    },
+    {
+      "jokoa": "Galderen Jolasa",
+      "jokalaria": "Eneko",
+      "puntuazioa": 2,
+      "data": "2026-11-17",
+      "ordua": "10:40"
+    }
+  ]
+}

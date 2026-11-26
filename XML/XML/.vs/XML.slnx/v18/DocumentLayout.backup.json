@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A327125E-C27C-4E63-94E7-E959E2B16F3D}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\ibilgailuak.xsd||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A327125E-C27C-4E63-94E7-E959E2B16F3D}|XML.csproj|solutionrelative:ibilgailuak.xsd||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A327125E-C27C-4E63-94E7-E959E2B16F3D}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\ibilgailuak.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A327125E-C27C-4E63-94E7-E959E2B16F3D}|XML.csproj|solutionrelative:ibilgailuak.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A327125E-C27C-4E63-94E7-E959E2B16F3D}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\ibilgailuak.dtd||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A327125E-C27C-4E63-94E7-E959E2B16F3D}|XML.csproj|solutionrelative:ibilgailuak.dtd||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ibilgailuak.dtd",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.dtd",
+              "RelativeDocumentMoniker": "ibilgailuak.dtd",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.dtd",
+              "RelativeToolTip": "ibilgailuak.dtd",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003572|",
+              "WhenOpened": "2026-11-19T12:41:54.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ibilgailuak.xsd",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.xsd",
+              "RelativeDocumentMoniker": "ibilgailuak.xsd",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.xsd",
+              "RelativeToolTip": "ibilgailuak.xsd",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-11-19T12:56:22.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ibilgailuak.xml",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.xml",
+              "RelativeDocumentMoniker": "ibilgailuak.xml",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.xml",
+              "RelativeToolTip": "ibilgailuak.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-19T12:02:07.338Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

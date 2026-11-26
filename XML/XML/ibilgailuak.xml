@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<ibilgailuak xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="ibilgailuak.xsd">
+
+	<autoa>
+		<marka>Toyota</marka>
+		<modeloa>Corolla</modeloa>
+		<kilometrajea>45000</kilometrajea>
+		<urteak>5</urteak>
+	</autoa>
+
+	<kamioia>
+		<marka>Volvo</marka>
+		<modeloa>FH16</modeloa>
+		<kilometrajea>250000</kilometrajea>
+		<urteak>8</urteak>
+	</kamioia>
+
+	<autoa>
+		<marka>BMW</marka>
+		<modeloa>320d</modeloa>
+		<kilometrajea>120000</kilometrajea>
+		<urteak>6</urteak>
+	</autoa>
+
+</ibilgailuak>

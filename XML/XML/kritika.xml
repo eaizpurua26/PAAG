@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<fitxa_teknikoa>
+	<izenburua>Pinocho</izenburua>
+
+	<zuzendariak>
+		<zuzendaria>Guillermo del Toro</zuzendaria>
+		<zuzendaria>Mark Gustafson</zuzendaria>
+	</zuzendariak>
+
+	<herrialdea>Ameriketako Estatu Batuak</herrialdea>
+	<urtea>2022</urtea>
+	<estreinaldi_data>2022-11-25</estreinaldi_data>
+
+	<generoak>
+		<generoa>Drama</generoa>
+		<generoa>Fantasia</generoa>
+	</generoak>
+
+	<gidoia>
+		<gidoilariak>
+			<gidoilaria>Guillermo del Toro</gidoilaria>
+			<gidoilaria>Patrick McHale</gidoilaria>
+		</gidoilariak>
+		<oinarria>Carlo Collodiren istorioan oinarrituta</oinarria>
+	</gidoia>
+
+	<iraupena>117</iraupena>
+
+	<sinopsia>
+		Mussoliniren Italiako faxismoaren gorakadaren garaian,
+		magiaren bidez bizia hartzen duen egurrezko mutiko bat
+		aitaren itxaropenak betetzen saiatzen da.
+	</sinopsia>
+</fitxa_teknikoa>

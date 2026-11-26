@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\kritika.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|solutionrelative:kritika.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\puntuak.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|solutionrelative:puntuak.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\ibilgailuak.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|solutionrelative:ibilgailuak.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|c:\\users\\eneko\\desktop\\izarraitz\\markatze_lenguaiak\\xml\\xml\\faktura.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{665EDFBB-7D3D-7702-48A2-7A1E4DDF8DC8}|XML.csproj|solutionrelative:faktura.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "kritika.xml",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\kritika.xml",
+              "RelativeDocumentMoniker": "kritika.xml",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\kritika.xml",
+              "RelativeToolTip": "kritika.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-24T10:58:45.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "puntuak.json",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\puntuak.json",
+              "RelativeDocumentMoniker": "puntuak.json",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\puntuak.json",
+              "RelativeToolTip": "puntuak.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-24T09:38:51.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "faktura.xml",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\faktura.xml",
+              "RelativeDocumentMoniker": "faktura.xml",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\faktura.xml",
+              "RelativeToolTip": "faktura.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-24T09:25:28.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ibilgailuak.xml",
+              "DocumentMoniker": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.xml",
+              "RelativeDocumentMoniker": "ibilgailuak.xml",
+              "ToolTip": "C:\\Users\\eneko\\Desktop\\Izarraitz\\Markatze_lenguaiak\\XML\\XML\\ibilgailuak.xml",
+              "RelativeToolTip": "ibilgailuak.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-19T12:02:07.338Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
